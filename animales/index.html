@@ -3,18 +3,124 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>animales</title>
-<link rel="stylesheet" href="css/estilos.css">
+    <title>Animales</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comforter&family=Fascinate&family=Macondo&family=Permanent+Marker&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
-
-    </header>
+        <img id="delfines" src="imagenes/pexels-jonasvonwerne-3354346.jpg" alt="imagenes de delfines"/>
+        <h1 id="titulo">
+         Fauna marina   
+        </h1>
+        <nav>
+            <ul id="menu">
+                <li>Seccion 1</li>
+                <li>Seccion 2</li>
+                <li> Seccion 3</li>
+            </ul>
+        </nav>
+        <button class="btn">Ingresar</button>
+        <button class="btn" >Registrar </button>
+        <input id="barra" type="text" placeholder="buscar">
+            <button id="buscar" class="btn">Buscar</button>
+       </header>
     <main>
+        <section id="tarjeta1">
+            <img id="imagen1"src="imagenes/pexels-pawelkalisinski-1076758 (2).jpg" alt="imagen de ballena">
+            <p id="parrafo1">
+                Los océanos de la Tierra albergan millones de especies animales y vegetales, así como potencialmente millones más que aún no han sido descubiertas.
+                 Son ecosistemas delicadamente equilibrados y su funcionamiento saludable es clave para el equilibrio de toda la vida en la Tierra. 
+                 Mucha gente ve la vida marina como algo totalmente separado de la vida terrestre, pero ambas están mucho más conectadas de lo que podríamos pensar.
+                  El comportamiento y las decisiones de las personas tienen un gran impacto en el bienestar de nuestros amigos acuáticos.
+                La vida marina se refiere a todos los animales, plantas y organismos que viven en los mares y océanos de agua salada de la Tierra.
+                 Desde el plancton más pequeño hasta la ballena más grande,
+                 todos los organismos desempeñan un papel en el funcionamiento saludable de estos asombrosos y complejos ecosistemas.
+                <p>
+                <a id="enlace1"
+                href="https://europe.oceana.org/es/reportaje-profundidades-marinas/">
+                    Conoce en  mas 
+                </a>
+        </section>
+                        <div>
+                            <img src="imagenes/pexels-rudy-kirchner-278171-831084.jpg" alt="imagen de medusa">
+                            <p> 
+                                Mamíferos marinos:
+                Los mamíferos marinos son, en general, criaturas marinas de mayor tamaño que viven bajo el agua, pero que también necesitan respirar aire. 
+                En todo el mundo, estos mamíferos marinos siguen perdiendo la vida innecesariamente debido a la pérdida de su hábitat, 
+                a la captura y matanza por parte de las flotas pesqueras («pesca incidental«), a la caza y a la contaminación acústica.
+                        Los mamíferos marinos son:
+                                *Delfines
+                                *Ballenas
+                                *Focas
+                                *Nutrias
+                                *Marsopas
+                                *Manatíes
+                            </p>
+                            <a href="https://genv.org/es/vida-marina/">
+                                Conoce mas
+                            </a>
+                        </div>
+                        <video controls>
+                            <source src="video/Download.mp4" type="video/mp4">
+                        </video>
+                        <iframe
+                        
+                        src="https://www.youtube.com/embed/DqCpRMDOqP0"
+                        title="video de la vida marina"
+                        frameborder="0"
+                        allow="acceleromeeter; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                        </iframe>
+                    </main>
+            <footer>
+                    <a href="">
+                        <img srcset="" alt=""/>
+                    </a>
+                    <a href="">
+                        <img src="" alt=""/>
+                    </a>
+                    <a href="">
+                        <img src="" alt=""/>
+                    </a>
+                    <form id="formulario" method="post">
+                        <fieldset>
+                        <legend>Datos de contacto</legend>
+                        <label for="nombre">Introduce tu nombre</label><br />
+                        <input type="text" id="nombre" placeholder="Mia Fernanda Caldera"> <br />
+                        <label for="telefono">Introduce tu numero de telefonico</label> <br />
+                        <input type="tel" id="telefono" placeholder="66 6666 6666"><br />
+                        <label for="correo">Introduce tu correo electronico</label><br />
+                        <input type="email" id="correo"placeholder="miafertovarc@gmail.com"><br />
 
-    </main>
-    <footer>
-
-    </footer>
-</body>
-</html>
+                        <label for="genero">Introduce tu genero</label><br />
+                        <input type="radio" id="femenino" value="genero" name="genero"    />
+                        <label for="femenino">Femenino</label><br />
+                        <input type="radio" id="masculino" value="masculino" name="genero"  />
+                        <label for="masculino">Masculino</label><br />
+                        <input type="radio" name="genero" id="noBinario" value="noBinario">
+                        <label for="noBinario">Prefiero no decir</label><br />
+                        <h3>Seleccione sus colores favoritos</h3>
+                        <label for="morado">Morado</label>
+                        <input type="checkbox" id="morado" name="color">
+                        <label for="negro">Negro</label>
+                        <input type="checkbox" id="negro" name="color">
+                        <label for="rosa">Rosa</label>
+                        <input type="checkbox" id="rosa" name="color">
+                        <h3>Selecciona el dia</h3>
+                        <select name="dia" id="day">
+                            <option value="lunes">Lunes</option>
+                            <option value="martes">Martes</option>
+                            <option value="miercoles">Miercoles</option>
+                            <option value="jueves">Jueves</option>
+                            <option value="viernes">Viernes</option>
+                            </select><br />
+                            <¡-- <input type="submit"  /> -->
+                             <button>Enviar</button>
+                        </fieldset>
+                        </form>
+                     </footer>
+                    </body>
+                </html>

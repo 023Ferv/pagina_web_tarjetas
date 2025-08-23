@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#delfines{
+width: 100px;
+position: relative;
+left: 20%;
+top: 200px;
+}
+#titulo{
+   font-family: "Macondo", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 180px;
+  position: relative;
+  left: 30%;
+}
+#menu{
+     font-family: "Macondo", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 30px;
+  position: relative;
+  left: 1850px;
+  bottom: 80px;
+  list-style: none;
+}
+.btn{
+    font-family: "Macondo", cursive;
+  font-weight: 400;
+  font-style: normal;
+  height: 50px;
+    width: 50px;
+    background-color: #12405d;
+    color: aliceblue;
+    border-radius: 10px;
+    position: relative;
+    left: 87%;
+    bottom: 359px;
+    position: relative;
+    left: 87%;
+    bottom: 359px;
+}
+
+#barra{
+    position: relative;
+    left: 35%;
+    bottom: 360px;
+    width: 250px;
+    height: 40px;
+    border-radius: 50px;
+}
+
+#buscar{
+    position: relative;
+    left: 35%;
+    bottom: 360px;
+    height: 50px;
+    width: 50px;
+    background-color: #12405d;
+    color: aliceblue;
+    border-radius: 10px;
+}
+
+#imagen1{
+    width: 400px;
+    position: absolute;
+    left: 8%;
+    top: 50px;
+    border: 3px #12273f solid;
+    padding: 10px;
+    height: 270px;
+}
+
+#tarjeta1{
+    background-image: url(../imagenes/37595931-playa-de-es-trenc-mallorca-ses-arenes-en-las-islas-baleares-campos-de-mallorca-españa.jpg);
+    background-size: cover;
+    border-radius: 20px;
+    border: 5px #12273f solid;
+    width: 500px;
+    height: 800px;
+    position: relative;
+}
+
+#parrafo1{
+    width: 400px;
+    position: absolute; 
+    color: rgb(0, 0, 0);
+    font-family: "Macondo", cursive;
+  font-weight: 300;
+  font-style: normal;
+  top: 350px;
+  font-size: 18px;
+  left: 10%;
+  text-align: justify;
+  height: 300px;
+}
+
+#enlace1{
+    position: absolute;
+    top: 750px;
+    left: 40%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 300;
+  font-style: normal;
+  font-size: 18px;
+}
+
+#formulario{
+    width:30%;
+    font-family: "Macondo", cursive;
+    font font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+
+#nombre{
+    margin-bottom:10px;
+}
+
+#telefono{
+    margin-bottom: 10px;
+}
+
+#correo{
+    margin-bottom: 10px;
+}
+
+#noBinario{
+    margin-bottom: 10px;
+}
+
+#dia{
+    margin-top: 10px;
+}
+
+#enviar{
+    margin-top: 10px;
+}
+
